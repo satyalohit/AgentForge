@@ -1,25 +1,55 @@
-# CommandForge
+# 🤖 AgentForge
 
-CommandForge is an autonomous AI agent framework built in Go that empowers developers to create powerful, tool-using AI agents that can execute commands, browse the web, and perform complex tasks with minimal human intervention.
+[![Go Version](https://img.shields.io/github/go-mod/go-version/prathyushnallamothu/agentforge)](https://golang.org/doc/devel/release.html)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT)
+[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](http://makeapullrequest.com)
 
-## Features
+**AgentForge** is an autonomous AI agent framework built in Go. It empowers developers to create powerful, tool-using AI agents capable of executing commands, browsing the web, and performing complex, multi-step tasks with minimal human intervention.
 
-- **Autonomous Operation**: Agents can plan and execute multi-step tasks autonomously
-- **Multiple Agent Types**: ReAct agents for reasoning, ToolCall agents for execution, and ForgeAgents combining both
-- **Tool Ecosystem**: Pre-built tools for bash commands, Python execution, file management, web search, and web browsing
-- **Flexible Architecture**: Modular design allows easy extension with new tools and capabilities
-- **Background Command Execution**: Execute commands with real-time streaming output
-- **Planning Capabilities**: Break down complex tasks into executable steps
-- **Web UI and API Server**: Control agents through a web interface or API
+---
 
-## Installation
+## 📑 Table of Contents
+- [✨ Features](#-features)
+- [🚀 Getting Started](#-getting-started)
+  - [Prerequisites](#prerequisites)
+  - [Installation](#installation)
+- [⚙️ Configuration](#️-configuration)
+- [💻 Usage](#-usage)
+  - [Command Line Interface](#command-line-interface)
+  - [Example Prompts](#example-prompts)
+- [🏗️ Architecture](#️-architecture)
+- [🔌 Extending AgentForge](#-extending-agentforge)
+- [🌐 API Server](#-api-server)
+- [🧠 Advanced Features](#-advanced-features)
+- [🤝 Contributing](#-contributing)
+- [📄 License](#-license)
+
+---
+
+## ✨ Features
+
+- **Autonomous Operation**: Agents seamlessly plan and execute complex, multi-step tasks.
+- **Versatile Agent Types**: Includes `ReAct` agents for deep reasoning, `ToolCall` agents for rapid execution, and `ForgeAgents` that combine the best of both.
+- **Rich Tool Ecosystem**: Comes out-of-the-box with tools for bash execution, Python scripting, file management, and robust web browsing/search.
+- **Flexible & Modular**: Architected for extensibility—easily plug in custom tools and capabilities.
+- **Background Execution**: Run heavy commands in the background with real-time streaming output.
+- **Advanced Planning**: Automatically breaks down macro-goals into micro-executable steps.
+- **Dual Interface**: Control your agents via an interactive CLI or a fully-featured API server.
+
+---
+
+## 🚀 Getting Started
 
 ### Prerequisites
 
-- Go 1.24+
-- OpenAI API key (for GPT-4o models)
-- DeepSeek API key (for deepseek-chat models)
-- Optional: Tavily API key (for enhanced web search capabilities)
+Ensure you have the following installed and configured before starting:
+- **Go 1.24+**
+- **OpenAI API Key** (for `gpt-4o` models)
+- **DeepSeek API Key** (for `deepseek-chat` models)
+- *Optional:* **Tavily API Key** (for enhanced web search capabilities)
+
+### Installation
+
 
 ### Quick Start
 
